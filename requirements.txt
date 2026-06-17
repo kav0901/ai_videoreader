@@ -1,5 +1,5 @@
 streamlit
 youtube-transcript-api
-yt-dlp>=2024.05.01
+yt-dlp>=2026.06.09
 google-genai
 fpdf
